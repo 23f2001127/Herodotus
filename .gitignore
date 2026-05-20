@@ -1,0 +1,14 @@
+# Python & Environment
+__pycache__/
+*.pyc
+.env
+venv/
+env/
+
+# Data
+backend/data/
+
+# Node/Vue
+node_modules/
+dist/
+.DS_Store
